@@ -94,8 +94,10 @@ The core governance mechanism has completed a 6-month trial in a discipline insp
 **Chinese:**
 石冰. 基于权能三分架构（TAFA）的公立医院AI治理智能体研究[J/OL]. 2026.
 
-**English:**
-Shi B. TAFA: Tripartite Authority-Function Architecture for AI Governance Agents in Public Hospitals[J/OL]. 2026.
+**English (arXiv pending):**
+Shi B. TAFA: Tripartite Authority-Function Architecture for AI Governance Agents in Public Hospitals[J/OL]. arXiv, 2026. (arXiv ID pending)
+
+**Contact:** shibing@mail.sysu.edu.cn
 
 ---
 ## License
